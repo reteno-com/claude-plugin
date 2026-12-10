@@ -1,0 +1,27 @@
+{
+  "name": "reteno",
+  "description": "Reteno email creation, editing, localization, analytics, deliverability, Business Profile updates, segments and workflows",
+  "version": "0.5.1",
+  "author": {
+    "name": "Reteno"
+  },
+  "homepage": "https://github.com/reteno-com/claude-plugin",
+  "repository": "https://github.com/reteno-com/claude-plugin",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://reteno.com/privacy-policy",
+  "license": "UNLICENSED",
+  "keywords": [
+    "reteno",
+    "email",
+    "marketing",
+    "deliverability",
+    "analytics"
+  ],
+  "mcpServers": {
+    "reteno": {
+      "type": "http",
+      "url": "https://mcp.reteno.com/claude",
+      "timeout": 660000
+    }
+  }
+}
